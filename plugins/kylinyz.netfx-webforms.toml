@@ -1,0 +1,6 @@
+repository = "https://github.com/KylinYZ/openidea-netfx-webforms"
+
+[[versions]]
+version = "0.3.2"
+package = "https://github.com/KylinYZ/openidea-netfx-webforms/releases/download/v0.3.2/kylinyz.netfx-webforms-0.3.2.oiplugin"
+sha256 = "15b16c48a1f0acd66185c2b8611e2d983e25d3fe4bc8bfb0b6e615b0c1bd4802"
